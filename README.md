@@ -48,46 +48,46 @@ Ranked by score (GitHub stars and recent activity; see [how the ranking works](#
 
 | # | Server | Publisher | Type | Hosting | ⭐ Stars | Score |
 |---:|---|---|---|---|---:|---:|
-| 1 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools (Google) | Open source | 🏠 Local | 63.7K | 100.0 |
+| 1 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools (Google) | Open source | 🏠 Local | 63.8K | 100.0 |
 | 2 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Microsoft | Open source | 🏠 Local | 41.1K | 96.6 |
-| 3 | [Scrapling MCP](https://github.com/D4Vinci/Scrapling) | Scrapling | Open source | 🏠 Local | 109.5K† | 93.2 |
-| 4 | [Fetch (reference server)](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) | Model Context Protocol | Open source | 🏠 Local | 92.9K† | 91.9 |
-| 5 | [Crawl4AI (built-in MCP)](https://docs.crawl4ai.com) | Crawl4AI | Open source | ☁️ Hosted · 🏠 Local | 89K† | 91.8 |
-| 6 | [Apify MCP](https://github.com/apify/apify-mcp-server) | Apify | Vendor | ☁️ Hosted · 🏠 Local | 21K | 91.3 |
+| 3 | [Scrapling MCP](https://github.com/D4Vinci/Scrapling) | Scrapling | Open source | 🏠 Local | 109.6K† | 93.2 |
+| 4 | [Crawl4AI (built-in MCP)](https://docs.crawl4ai.com) | Crawl4AI | Open source | ☁️ Hosted · 🏠 Local | 89.1K† | 91.9 |
+| 5 | [Fetch (reference server)](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) | Model Context Protocol | Open source | 🏠 Local | 92.9K† | 91.7 |
+| 6 | [Apify MCP](https://github.com/apify/apify-mcp-server) | Apify | Vendor | ☁️ Hosted · 🏠 Local | 21.1K | 91.5 |
 | 7 | [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) | Firecrawl | Vendor | ☁️ Hosted · 🏠 Local | 8.1K | 84.1 |
-| 8 | [Skyvern MCP](https://github.com/Skyvern-AI/skyvern) | Skyvern | Vendor | ☁️ Hosted · 🏠 Local | 23.7K† | 81.7 |
-| 9 | [Exa MCP](https://github.com/exa-labs/exa-mcp-server) | Exa | Vendor | ☁️ Hosted · 🏠 Local | 5.3K | 80.6 |
-| 10 | [Browser MCP](https://github.com/browsermcp/mcp) | Browser MCP | Open source | 🏠 Local | 7.5K | 78.1 |
+| 8 | [Browser MCP](https://github.com/browsermcp/mcp) | Browser MCP | Open source | 🏠 Local | 7.5K | 83.6 |
+| 9 | [Skyvern MCP](https://github.com/Skyvern-AI/skyvern) | Skyvern | Vendor | ☁️ Hosted · 🏠 Local | 23.7K† | 81.7 |
+| 10 | [Exa MCP](https://github.com/exa-labs/exa-mcp-server) | Exa | Vendor | ☁️ Hosted · 🏠 Local | 5.3K | 80.4 |
 
 ### 🏢 From vendors
 
 | # | Server | Publisher | Hosting | ⭐ Stars | Score |
 |---:|---|---|---|---:|---:|
-| 1 | [Apify MCP](https://github.com/apify/apify-mcp-server) | Apify | ☁️ Hosted · 🏠 Local | 21K | 91.3 |
+| 1 | [Apify MCP](https://github.com/apify/apify-mcp-server) | Apify | ☁️ Hosted · 🏠 Local | 21.1K | 91.5 |
 | 2 | [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) | Firecrawl | ☁️ Hosted · 🏠 Local | 8.1K | 84.1 |
 | 3 | [Skyvern MCP](https://github.com/Skyvern-AI/skyvern) | Skyvern | ☁️ Hosted · 🏠 Local | 23.7K† | 81.7 |
-| 4 | [Exa MCP](https://github.com/exa-labs/exa-mcp-server) | Exa | ☁️ Hosted · 🏠 Local | 5.3K | 80.6 |
+| 4 | [Exa MCP](https://github.com/exa-labs/exa-mcp-server) | Exa | ☁️ Hosted · 🏠 Local | 5.3K | 80.4 |
 | 5 | [Bright Data MCP](https://github.com/brightdata/brightdata-mcp) | Bright Data | ☁️ Hosted · 🏠 Local | 2.8K | 76.0 |
 | 6 | [Tavily MCP](https://github.com/tavily-ai/tavily-mcp) | Tavily | ☁️ Hosted · 🏠 Local | 2.5K | 74.7 |
 | 7 | [Notte MCP](https://github.com/nottelabs/notte) | Notte | 🏠 Local | 2.1K† | 63.2 |
 | 8 | [AgentQL MCP](https://github.com/tinyfish-io/agentql-mcp) | AgentQL (TinyFish) | 🏠 Local | 186 | 52.9 |
 | 9 | [Hyperbrowser MCP](https://github.com/hyperbrowserai/mcp) | Hyperbrowser | 🏠 Local | 792 | 51.3 |
-| 10 | [Oxylabs MCP](https://github.com/oxylabs/oxylabs-mcp) | Oxylabs | ☁️ Hosted · 🏠 Local | 106 | 50.1 |
+| 10 | [Oxylabs MCP](https://github.com/oxylabs/oxylabs-mcp) | Oxylabs | ☁️ Hosted · 🏠 Local | 106 | 49.9 |
 
 ### 👥 Open source & community
 
 | # | Server | Publisher | Type | Hosting | ⭐ Stars | Score |
 |---:|---|---|---|---|---:|---:|
-| 1 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools (Google) | Open source | 🏠 Local | 63.7K | 100.0 |
+| 1 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools (Google) | Open source | 🏠 Local | 63.8K | 100.0 |
 | 2 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | Microsoft | Open source | 🏠 Local | 41.1K | 96.6 |
-| 3 | [Scrapling MCP](https://github.com/D4Vinci/Scrapling) | Scrapling | Open source | 🏠 Local | 109.5K† | 93.2 |
-| 4 | [Fetch (reference server)](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) | Model Context Protocol | Open source | 🏠 Local | 92.9K† | 91.9 |
-| 5 | [Crawl4AI (built-in MCP)](https://docs.crawl4ai.com) | Crawl4AI | Open source | ☁️ Hosted · 🏠 Local | 89K† | 91.8 |
-| 6 | [Browser MCP](https://github.com/browsermcp/mcp) | Browser MCP | Open source | 🏠 Local | 7.5K | 78.1 |
+| 3 | [Scrapling MCP](https://github.com/D4Vinci/Scrapling) | Scrapling | Open source | 🏠 Local | 109.6K† | 93.2 |
+| 4 | [Crawl4AI (built-in MCP)](https://docs.crawl4ai.com) | Crawl4AI | Open source | ☁️ Hosted · 🏠 Local | 89.1K† | 91.9 |
+| 5 | [Fetch (reference server)](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) | Model Context Protocol | Open source | 🏠 Local | 92.9K† | 91.7 |
+| 6 | [Browser MCP](https://github.com/browsermcp/mcp) | Browser MCP | Open source | 🏠 Local | 7.5K | 83.6 |
 | 7 | [Playwright MCP Server](https://github.com/executeautomation/mcp-playwright) | @executeautomation | Community | 🏠 Local | 5.7K | 66.4 |
 | 8 | [fetch-mcp](https://github.com/zcaceres/fetch-mcp) | @zcaceres | Community | 🏠 Local | 837 | 64.4 |
-| 9 | [browser-use-mcp-server](https://github.com/kontext-dev/browser-use-mcp-server) | @kontext-dev | Community | 🏠 Local | 849 | 62.2 |
-| 10 | [Invisible Playwright MCP](https://github.com/oss-invisible/playwright_mcp) | @oss-invisible | Community | 🏠 Local | 615 | 60.9 |
+| 9 | [browser-use-mcp-server](https://github.com/kontext-dev/browser-use-mcp-server) | @kontext-dev | Community | 🏠 Local | 849 | 62.0 |
+| 10 | [Invisible Playwright MCP](https://github.com/oss-invisible/playwright_mcp) | @oss-invisible | Community | 🏠 Local | 615 | 60.7 |
 
 <sub>† Stars belong to a bigger project that includes the MCP server, so they count for less in the score.</sub>
 
@@ -110,8 +110,8 @@ Published by the company or project behind the tool, grouped by category and ord
 
 ### 🛡️ Scraping APIs & Unblockers
 
-- [**Firecrawl MCP**](https://github.com/firecrawl/firecrawl-mcp-server) by [Firecrawl](https://firecrawl.dev) - Search, scrape, map, crawl and extract structured data, with screenshots and page interaction; works with Firecrawl cloud or self-hosted.<br><sub>⭐ 8.1K (+38 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 1,000 credits/month · `JS` · `Crawl` · `Search` · `JSON` · `Markdown` · `Screenshots`</sub>
-- [**Bright Data MCP**](https://github.com/brightdata/brightdata-mcp) by [Bright Data](https://brightdata.com) - Search engines, markdown scraping, structured data for major platforms and a scraping browser, with bot-detection bypass and CAPTCHA solving.<br><sub>⭐ 2.8K (+1 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 5,000 requests/month · `Anti-bot` · `JS` · `Browser` · `Search` · `JSON` · `Proxies` · `Markdown`</sub>
+- [**Firecrawl MCP**](https://github.com/firecrawl/firecrawl-mcp-server) by [Firecrawl](https://firecrawl.dev) - Search, scrape, map, crawl and extract structured data, with screenshots and page interaction; works with Firecrawl cloud or self-hosted.<br><sub>⭐ 8.1K (+44 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 1,000 credits/month · `JS` · `Crawl` · `Search` · `JSON` · `Markdown` · `Screenshots`</sub>
+- [**Bright Data MCP**](https://github.com/brightdata/brightdata-mcp) by [Bright Data](https://brightdata.com) - Search engines, markdown scraping, structured data for major platforms and a scraping browser, with bot-detection bypass and CAPTCHA solving.<br><sub>⭐ 2.8K (+2 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 5,000 requests/month · `Anti-bot` · `JS` · `Browser` · `Search` · `JSON` · `Proxies` · `Markdown`</sub>
 - [**Oxylabs MCP**](https://github.com/oxylabs/oxylabs-mcp) by [Oxylabs](https://oxylabs.io) - Universal, Google and Amazon scrapers through the Web Scraper API, plus AI Studio tools for AI scraping, crawling, search and mapping.<br><sub>⭐ 106 · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 1,000 AI Studio credits; one-week Web Scraper API trial · `Anti-bot` · `JS` · `Proxies` · `Search` · `Crawl` · `JSON` · `Markdown`</sub>
 - [**Decodo MCP**](https://github.com/Decodo/mcp-web-scraper) by [Decodo](https://decodo.com) - Connect agents to Decodo's Web Scraping API for live web data, with proxies and JS rendering.<br><sub>⭐ 45 · 🏠 Local · 🔑 Free tier: Free trial · `Anti-bot` · `JS` · `Proxies`</sub>
 - [**Olostep MCP**](https://github.com/olostep/olostep-mcp-server) by [Olostep](https://www.olostep.com) - Scrape, crawl, batch-extract and search the web through the Olostep API.<br><sub>⭐ 25 · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 500 requests/month · `JS` · `Crawl` · `Search` · `Markdown`</sub>
@@ -164,7 +164,7 @@ npx -y @geekflare/mcp
 
 ### 📦 Marketplaces & Pre-built Scrapers
 
-- [**Apify MCP**](https://github.com/apify/apify-mcp-server) by [Apify](https://apify.com) - Search the Apify Store and run any of thousands of ready-made scrapers (Actors) for social media, maps, e-commerce and more.<br><sub>⭐ 21K (+974 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: $5/month platform usage · `Anti-bot` · `JSON` · `Crawl` · `Search`</sub>
+- [**Apify MCP**](https://github.com/apify/apify-mcp-server) by [Apify](https://apify.com) - Search the Apify Store and run any of thousands of ready-made scrapers (Actors) for social media, maps, e-commerce and more.<br><sub>⭐ 21.1K (+1062 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: $5/month platform usage · `Anti-bot` · `JSON` · `Crawl` · `Search`</sub>
 
 <details><summary>Install / connect</summary>
 
@@ -178,10 +178,10 @@ npx -y @apify/actors-mcp-server
 
 ### ☁️ Cloud Browsers
 
-- [**Skyvern MCP**](https://github.com/Skyvern-AI/skyvern) by [Skyvern](https://www.skyvern.com) - Vision-plus-DOM browser agent for multi-step jobs like logging in, filling forms and downloading files; self-hosted or Skyvern Cloud.<br><sub>⭐ 23.7K† (+41 this week) · ☁️ Hosted · 🏠 Local · 🆓 Free · `Browser` · `JS` · `JSON`</sub>
-- [**Notte MCP**](https://github.com/nottelabs/notte) by [Notte](https://www.notte.cc) - Cloud browser sessions with observe, scrape and act tools, plus a web agent that completes tasks on any site.<br><sub>⭐ 2.1K† (+24 this week) · 🏠 Local · 🔑 API key · `Browser` · `JS` · `JSON` · `Screenshots`</sub>
+- [**Skyvern MCP**](https://github.com/Skyvern-AI/skyvern) by [Skyvern](https://www.skyvern.com) - Vision-plus-DOM browser agent for multi-step jobs like logging in, filling forms and downloading files; self-hosted or Skyvern Cloud.<br><sub>⭐ 23.7K† (+47 this week) · ☁️ Hosted · 🏠 Local · 🆓 Free · `Browser` · `JS` · `JSON`</sub>
+- [**Notte MCP**](https://github.com/nottelabs/notte) by [Notte](https://www.notte.cc) - Cloud browser sessions with observe, scrape and act tools, plus a web agent that completes tasks on any site.<br><sub>⭐ 2.1K† (+26 this week) · 🏠 Local · 🔑 API key · `Browser` · `JS` · `JSON` · `Screenshots`</sub>
 - [**Hyperbrowser MCP**](https://github.com/hyperbrowserai/mcp) by [Hyperbrowser](https://www.hyperbrowser.ai) - Scrape, extract structured data and crawl pages using Hyperbrowser's cloud browsers.<br><sub>⭐ 792 · 🏠 Local · 🔑 API key · `Browser` · `JS` · `Crawl` · `JSON` · `Anti-bot`</sub>
-- [**Browserbase MCP**](https://github.com/browserbase/mcp-server-browserbase) by [Browserbase](https://www.browserbase.com) - Cloud browsers driven by natural-language actions through Stagehand, with sessions, screenshots and parallel browsers.<br><sub>⭐ 3.4K · 📦 Archived · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 1 browser hour/month · `Browser` · `JS` · `Anti-bot` · `Screenshots`</sub>
+- [**Browserbase MCP**](https://github.com/browserbase/mcp-server-browserbase) by [Browserbase](https://www.browserbase.com) - Cloud browsers driven by natural-language actions through Stagehand, with sessions, screenshots and parallel browsers.<br><sub>⭐ 3.4K (+1 this week) · 📦 Archived · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 1 browser hour/month · `Browser` · `JS` · `Anti-bot` · `Screenshots`</sub>
 - [**Steel MCP**](https://github.com/steel-dev/steel-mcp-server) by [Steel](https://steel.dev) - Navigate the web with Puppeteer-based tools on Steel cloud or self-hosted browsers.<br><sub>⭐ 58 · 📦 Archived · 🏠 Local · 🔑 API key · `Browser` · `JS`</sub>
 
 <details><summary>Install / connect</summary>
@@ -204,9 +204,9 @@ npx -y github:steel-dev/steel-mcp-server
 
 ### 🌐 Local Browser Control
 
-- [**Chrome DevTools MCP**](https://github.com/ChromeDevTools/chrome-devtools-mcp) by [Chrome DevTools (Google)](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Control and inspect a live Chrome browser, including network requests, console and performance traces.<br><sub>⭐ 63.7K (+865 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS` · `Screenshots`</sub>
-- [**Playwright MCP**](https://github.com/microsoft/playwright-mcp) by [Microsoft](https://playwright.dev) - Drive Chrome, Firefox or WebKit through accessibility snapshots, with 70+ tools for navigation, forms, screenshots and tracing.<br><sub>⭐ 41.1K (+264 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS` · `Screenshots`</sub>
-- [**Browser MCP**](https://github.com/browsermcp/mcp) by [Browser MCP](https://browsermcp.io) - Automate your own local Chrome, including its logged-in sessions, through a browser extension.<br><sub>⭐ 7.5K (+29 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS`</sub>
+- [**Chrome DevTools MCP**](https://github.com/ChromeDevTools/chrome-devtools-mcp) by [Chrome DevTools (Google)](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Control and inspect a live Chrome browser, including network requests, console and performance traces.<br><sub>⭐ 63.8K (+920 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS` · `Screenshots`</sub>
+- [**Playwright MCP**](https://github.com/microsoft/playwright-mcp) by [Microsoft](https://playwright.dev) - Drive Chrome, Firefox or WebKit through accessibility snapshots, with 70+ tools for navigation, forms, screenshots and tracing.<br><sub>⭐ 41.1K (+298 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS` · `Screenshots`</sub>
+- [**Browser MCP**](https://github.com/browsermcp/mcp) by [Browser MCP](https://browsermcp.io) - Automate your own local Chrome, including its logged-in sessions, through a browser extension.<br><sub>⭐ 7.5K (+30 this week) · 🏠 Local · 🆓 Free · `Browser` · `JS`</sub>
 
 <details><summary>Install / connect</summary>
 
@@ -223,7 +223,7 @@ npx @browsermcp/mcp@latest
 
 ### 🥷 Stealth & Anti-detect Browsers
 
-- [**Scrapling MCP**](https://github.com/D4Vinci/Scrapling) by [Scrapling](https://github.com/D4Vinci/Scrapling) - Stealth HTTP and browser fetching with Cloudflare handling and CSS-selector extraction, from the Scrapling library.<br><sub>⭐ 109.5K† (+844 this week) · 🏠 Local · 🆓 Free · `Anti-bot` · `JS` · `Browser` · `JSON`</sub>
+- [**Scrapling MCP**](https://github.com/D4Vinci/Scrapling) by [Scrapling](https://github.com/D4Vinci/Scrapling) - Stealth HTTP and browser fetching with Cloudflare handling and CSS-selector extraction, from the Scrapling library.<br><sub>⭐ 109.6K† (+944 this week) · 🏠 Local · 🆓 Free · `Anti-bot` · `JS` · `Browser` · `JSON`</sub>
 
 <details><summary>Install / connect</summary>
 
@@ -236,9 +236,9 @@ pip install "scrapling[ai]" && scrapling mcp
 
 ### 🔎 Search & Content Extraction
 
-- [**Fetch (reference server)**](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) by [Model Context Protocol](https://modelcontextprotocol.io) - The MCP project's reference server for fetching a URL and converting it to markdown. No JavaScript rendering.<br><sub>⭐ 92.9K† (+231 this week) · 🏠 Local · 🆓 Free · `Markdown`</sub>
-- [**Exa MCP**](https://github.com/exa-labs/exa-mcp-server) by [Exa](https://exa.ai) - Neural web search and page-content retrieval through the Exa API.<br><sub>⭐ 5.3K (+19 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: $10 API credits · `Search` · `Markdown`</sub>
-- [**Tavily MCP**](https://github.com/tavily-ai/tavily-mcp) by [Tavily](https://tavily.com) - Web search, URL extraction, site mapping and crawling through the Tavily API.<br><sub>⭐ 2.5K (+15 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 1,000 credits/month · `Search` · `Crawl` · `Markdown`</sub>
+- [**Fetch (reference server)**](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) by [Model Context Protocol](https://modelcontextprotocol.io) - The MCP project's reference server for fetching a URL and converting it to markdown. No JavaScript rendering.<br><sub>⭐ 92.9K† (+244 this week) · 🏠 Local · 🆓 Free · `Markdown`</sub>
+- [**Exa MCP**](https://github.com/exa-labs/exa-mcp-server) by [Exa](https://exa.ai) - Neural web search and page-content retrieval through the Exa API.<br><sub>⭐ 5.3K (+26 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: $10 API credits · `Search` · `Markdown`</sub>
+- [**Tavily MCP**](https://github.com/tavily-ai/tavily-mcp) by [Tavily](https://tavily.com) - Web search, URL extraction, site mapping and crawling through the Tavily API.<br><sub>⭐ 2.5K (+18 this week) · ☁️ Hosted · 🏠 Local · 🔑 Free tier: 1,000 credits/month · `Search` · `Crawl` · `Markdown`</sub>
 - [**AgentQL MCP**](https://github.com/tinyfish-io/agentql-mcp) by [AgentQL (TinyFish)](https://www.agentql.com) - Extract structured data from web pages with AgentQL queries.<br><sub>⭐ 186 (+1 this week) · 🏠 Local · 🔑 API key · `JSON` · `JS`</sub>
 - [**Jina AI MCP**](https://mcp.jina.ai) by [Jina AI](https://jina.ai) - Read URLs and PDFs as markdown, web and academic search, screenshots and reranking.<br><sub>☁️ Hosted · 🆓 Free · `Search` · `Markdown` · `Screenshots`</sub>
 
@@ -262,7 +262,7 @@ Remote: https://mcp.jina.ai/v1
 
 ### 🕸️ Self-hosted Crawlers
 
-- [**Crawl4AI (built-in MCP)**](https://docs.crawl4ai.com) by [Crawl4AI](https://crawl4ai.com) - Crawl4AI's Docker server exposes an MCP endpoint for crawling, scraping, screenshots, PDFs and extraction.<br><sub>⭐ 89K† (+345 this week) · ☁️ Hosted · 🏠 Local · 🆓 Free · `Crawl` · `JS` · `JSON` · `Markdown` · `Screenshots`</sub>
+- [**Crawl4AI (built-in MCP)**](https://docs.crawl4ai.com) by [Crawl4AI](https://crawl4ai.com) - Crawl4AI's Docker server exposes an MCP endpoint for crawling, scraping, screenshots, PDFs and extraction.<br><sub>⭐ 89.1K† (+376 this week) · ☁️ Hosted · 🏠 Local · 🆓 Free · `Crawl` · `JS` · `JSON` · `Markdown` · `Screenshots`</sub>
 
 <details><summary>Install / connect</summary>
 
@@ -336,7 +336,7 @@ npx @willbohn/spider-mcp
 
 ### 🕸️ Self-hosted Crawlers
 
-- [**mcp-crawl4ai-rag**](https://github.com/coleam00/mcp-crawl4ai-rag) by [@coleam00](https://github.com/coleam00) - Crawl sites with Crawl4AI and store them in a vector database for RAG.<br><sub>⭐ 2.3K (+2 this week) · 🏠 Local · 🆓 Free · `Crawl` · `Markdown`</sub>
+- [**mcp-crawl4ai-rag**](https://github.com/coleam00/mcp-crawl4ai-rag) by [@coleam00](https://github.com/coleam00) - Crawl sites with Crawl4AI and store them in a vector database for RAG.<br><sub>⭐ 2.3K (+3 this week) · 🏠 Local · 🆓 Free · `Crawl` · `Markdown`</sub>
 - [**crawl-mcp**](https://github.com/walksoda/crawl-mcp) by [@walksoda](https://github.com/walksoda) - Unofficial Crawl4AI MCP server for crawling, content extraction and AI analysis.<br><sub>⭐ 50 · 🏠 Local · 🆓 Free · `Crawl` · `JS` · `Markdown`</sub>
 - [**crawl4ai-mcp**](https://github.com/wyattowalsh/crawl4ai-mcp) by [@wyattowalsh](https://github.com/wyattowalsh) - Crawl4AI-powered crawling MCP server, packaged with Playwright browsers in Docker.<br><sub>⭐ 1 · 🏠 Local · 🆓 Free · `Crawl` · `JS`</sub>
 
@@ -364,13 +364,13 @@ What each server can do, as described in its own documentation. Free tiers are a
 | [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 🏠 Local | ✅ |  | ✅ | ✅ |  |  |  |  |  | ✅ |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | 🏠 Local | ✅ |  | ✅ | ✅ |  |  |  |  |  | ✅ |
 | [Scrapling MCP](https://github.com/D4Vinci/Scrapling) | 🏠 Local | ✅ | ✅ | ✅ | ✅ |  | ✅ |  |  |  |  |
-| [Fetch (reference server)](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) | 🏠 Local | ✅ |  |  |  |  |  |  |  | ✅ |  |
 | [Crawl4AI (built-in MCP)](https://docs.crawl4ai.com) | ☁️ Hosted · 🏠 Local | ✅ |  | ✅ |  | ✅ | ✅ |  |  | ✅ | ✅ |
+| [Fetch (reference server)](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) | 🏠 Local | ✅ |  |  |  |  |  |  |  | ✅ |  |
 | [Apify MCP](https://github.com/apify/apify-mcp-server) | ☁️ Hosted · 🏠 Local | $5/month platform usage | ✅ |  |  | ✅ | ✅ | ✅ |  |  |  |
 | [Firecrawl MCP](https://github.com/firecrawl/firecrawl-mcp-server) | ☁️ Hosted · 🏠 Local | 1,000 credits/month |  | ✅ |  | ✅ | ✅ | ✅ |  | ✅ | ✅ |
+| [Browser MCP](https://github.com/browsermcp/mcp) | 🏠 Local | ✅ |  | ✅ | ✅ |  |  |  |  |  |  |
 | [Skyvern MCP](https://github.com/Skyvern-AI/skyvern) | ☁️ Hosted · 🏠 Local | ✅ |  | ✅ | ✅ |  | ✅ |  |  |  |  |
 | [Exa MCP](https://github.com/exa-labs/exa-mcp-server) | ☁️ Hosted · 🏠 Local | $10 API credits |  |  |  |  |  | ✅ |  | ✅ |  |
-| [Browser MCP](https://github.com/browsermcp/mcp) | 🏠 Local | ✅ |  | ✅ | ✅ |  |  |  |  |  |  |
 | [Bright Data MCP](https://github.com/brightdata/brightdata-mcp) | ☁️ Hosted · 🏠 Local | 5,000 requests/month | ✅ | ✅ | ✅ |  | ✅ | ✅ | ✅ | ✅ |  |
 | [Tavily MCP](https://github.com/tavily-ai/tavily-mcp) | ☁️ Hosted · 🏠 Local | 1,000 credits/month |  |  |  | ✅ |  | ✅ |  | ✅ |  |
 | [Playwright MCP Server](https://github.com/executeautomation/mcp-playwright) | 🏠 Local | ✅ |  | ✅ | ✅ |  |  |  |  |  | ✅ |
