@@ -4,13 +4,13 @@
       "archived": false,
       "license": "BSD-3-Clause",
       "pushed_at": "2026-12-18T13:00:55Z",
-      "stars": 63949
+      "stars": 63982
     },
     "D4Vinci/Scrapling": {
       "archived": false,
       "license": "BSD-3-Clause",
-      "pushed_at": "2026-12-17T17:13:52Z",
-      "stars": 109911
+      "pushed_at": "2026-12-19T17:37:16Z",
+      "stars": 110003
     },
     "Decodo/mcp-web-scraper": {
       "archived": false,
@@ -39,8 +39,8 @@
     "Skyvern-AI/skyvern": {
       "archived": false,
       "license": "AGPL-3.0",
-      "pushed_at": "2026-12-18T18:04:08Z",
-      "stars": 23716
+      "pushed_at": "2026-12-20T06:38:32Z",
+      "stars": 23720
     },
     "ZenRows/zenrows-mcp": {
       "archived": false,
@@ -58,12 +58,12 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-18T21:07:48Z",
-      "stars": 21536
+      "stars": 21682
     },
     "brightdata/brightdata-mcp": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-16T10:03:53Z",
+      "pushed_at": "2026-12-20T10:39:11Z",
       "stars": 2811
     },
     "browserbase/mcp-server-browserbase": {
@@ -76,7 +76,7 @@
       "archived": false,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-16T15:06:40Z",
-      "stars": 7513
+      "stars": 7519
     },
     "coleam00/mcp-crawl4ai-rag": {
       "archived": false,
@@ -88,19 +88,19 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-19T03:34:34Z",
-      "stars": 5352
+      "stars": 5356
     },
     "executeautomation/mcp-playwright": {
       "archived": false,
       "license": "MIT",
       "pushed_at": "2025-12-13T04:28:38Z",
-      "stars": 5687
+      "stars": 5686
     },
     "firecrawl/firecrawl-mcp-server": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-19T06:21:28Z",
-      "stars": 8098
+      "pushed_at": "2026-12-19T16:33:20Z",
+      "stars": 8107
     },
     "hyperbrowserai/mcp": {
       "archived": false,
@@ -118,19 +118,19 @@
       "archived": false,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-17T23:28:40Z",
-      "stars": 41225
+      "stars": 41255
     },
     "modelcontextprotocol/servers": {
       "archived": false,
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-18T07:16:32Z",
-      "stars": 93008
+      "pushed_at": "2026-12-20T07:23:40Z",
+      "stars": 93021
     },
     "nottelabs/notte": {
       "archived": false,
       "license": "NOASSERTION",
-      "pushed_at": "2026-12-19T09:07:14Z",
-      "stars": 2140
+      "pushed_at": "2026-12-20T05:38:00Z",
+      "stars": 2141
     },
     "olostep/olostep-mcp-server": {
       "archived": false,
@@ -142,19 +142,19 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-11-24T15:16:44Z",
-      "stars": 607
+      "stars": 608
     },
     "oxylabs/oxylabs-mcp": {
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-17T14:48:28Z",
-      "stars": 106
+      "stars": 107
     },
     "redf0x1/camofox-mcp": {
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-11T01:51:56Z",
-      "stars": 130
+      "stars": 131
     },
     "steel-dev/steel-mcp-server": {
       "archived": true,
@@ -166,7 +166,7 @@
       "archived": false,
       "license": "MIT",
       "pushed_at": "2026-12-12T17:42:03Z",
-      "stars": 2532
+      "stars": 2536
     },
     "tinyfish-io/agentql-mcp": {
       "archived": false,
@@ -178,7 +178,7 @@
       "archived": false,
       "license": "Apache-2.0",
       "pushed_at": "2026-12-18T15:13:49Z",
-      "stars": 89173
+      "stars": 89207
     },
     "walksoda/crawl-mcp": {
       "archived": false,
@@ -189,7 +189,7 @@
     "whit3rabbit/camoufox-mcp": {
       "archived": false,
       "license": "MIT",
-      "pushed_at": "2026-12-14T00:46:27Z",
+      "pushed_at": "2026-12-19T20:45:40Z",
       "stars": 61
     },
     "willbohn/spider-mcp": {
@@ -211,5 +211,5 @@
       "stars": 837
     }
   },
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }

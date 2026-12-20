@@ -7,9 +7,9 @@ AI extraction API · [https://www.agentql.com](https://www.agentql.com)
 
 | Server | Category | Hosting | ⭐ Stars | Score |
 |---|---|---|---:|---:|
-| [AgentQL MCP](https://github.com/tinyfish-io/agentql-mcp) | Search & Content Extraction | 🏠 Local | 186 | 52.3 |
+| [AgentQL MCP](https://github.com/tinyfish-io/agentql-mcp) | Search & Content Extraction | 🏠 Local | 186 | 52.2 |
 
-- [**AgentQL MCP**](https://github.com/tinyfish-io/agentql-mcp) - Extract structured data from web pages with AgentQL queries.<br><sub>⭐ 186 (+1 this week) · 🏠 Local · 🔑 API key · `JSON` · `JS`</sub>
+- [**AgentQL MCP**](https://github.com/tinyfish-io/agentql-mcp) - Extract structured data from web pages with AgentQL queries.<br><sub>⭐ 186 · 🏠 Local · 🔑 API key · `JSON` · `JS`</sub>
 
 <details><summary>Install / connect</summary>
 
